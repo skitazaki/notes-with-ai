@@ -41,11 +41,35 @@ In short, a point estimate gives a single representative estimate, while an inte
 
 ## What a 95% Confidence Interval Means
 
-The 95% confidence level means that if the same sampling and interval-construction procedure were repeated under the same conditions, approximately 95% of the resulting intervals would contain the true population parameter.
+When constructing a confidence interval, we first choose a **confidence level**: the long-run coverage rate we want the interval procedure to achieve. Common choices are 90%, 95%, and 99%.
 
-In the frequentist interpretation, the population parameter is fixed, while the interval varies from sample to sample. Therefore, saying that the true mean has a 95% probability of being inside this particular interval after it has been observed is not the standard interpretation of a confidence interval.
+### Why is 95% commonly used?
 
-A confidence interval depends on the data and the assumptions of the estimation method. A 95% confidence level does not automatically correct measurement bias, sampling bias, or model misspecification.
+95% is not a uniquely correct statistical value or a natural cutoff. It is widely used as a convention because it often provides a practical balance: a high long-run rate of capturing the true value without making the interval unnecessarily wide.
+
+A higher confidence level requires the interval to cover more of the possible sampling variation, so the interval is usually wider. For example, with a standard normal approximation, a two-sided 90% interval extends about 1.645 standard errors on either side of the estimate; a 95% interval extends about 1.96; and a 99% interval about 2.576. With the same data and method, the 99% interval is wider than the 95% interval.
+
+| Confidence level | Critical value under the normal approximation | Typical consideration |
+|---|---:|---|
+| 90% | about 1.645 | A relatively narrower interval, with lower coverage |
+| 95% | about 1.96 | A common balance between coverage and interval width |
+| 99% | about 2.576 | Higher coverage when missing the true value is especially costly; wider interval |
+
+These critical values are examples for two-sided intervals using the standard normal distribution. In practice, the appropriate reference distribution—such as a t distribution—depends on the estimand and estimation method, so the critical value may differ.
+
+### What does 95% mean?
+
+A 95% confidence interval is constructed by a procedure designed so that, over repeated sampling under the same conditions, approximately 95% of the intervals contain the true population parameter.
+
+For example, imagine repeatedly drawing random samples of the same size from a population with a fixed purchase rate and calculating a 95% confidence interval in the same way each time. Across many repetitions, about 95% of those intervals would contain the true purchase rate, and about 5% would not. The 95% describes the long-run behavior of the interval procedure, not a guarantee attached to any single interval.
+
+Therefore, after observing a particular interval, it is not correct in the usual frequentist interpretation to say that the true purchase rate has a 95% probability of being inside that interval. Nor does a 95% confidence interval mean that the estimate itself has a 95% probability of being correct.
+
+### Choose the confidence level for the decision
+
+Rather than selecting 95% automatically, consider the importance of the decision and the consequences of an incorrect conclusion. An exploratory analysis may sometimes use 90%, while safety-critical or high-risk assessments may call for 99% or another more conservative level. In practice, choose the confidence level as part of the analysis plan, rather than changing it after seeing the results to obtain a preferred conclusion.
+
+For any confidence level, the actual coverage depends on the assumptions behind the sampling and estimation procedure. Setting the level to 95% does not automatically correct sampling bias, measurement error, or model misspecification.
 
 ## The General Form
 
