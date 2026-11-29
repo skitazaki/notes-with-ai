@@ -3,7 +3,7 @@ date: "2026-10-17T09:00:00+09:00"
 title: "データストーリーテリング"
 weight: 2
 prev: "/docs/data/analytics/data-understanding"
-next: "/docs/data/analytics"
+next: "/docs/data/analytics/confidence-interval"
 ---
 
 データストーリーテリング（Data Storytelling）とは、分析結果を根拠、語り、視覚表現を通じて伝える実践です。データが何を示し、その知見がなぜ重要で、どのような意思決定や行動につながるのかを、読み手が理解できるようにします。

@@ -3,7 +3,7 @@ date: "2026-10-17T09:00:00+09:00"
 title: "Data Storytelling"
 weight: 2
 prev: "/docs/data/analytics/data-understanding"
-next: "/docs/data/analytics"
+next: "/docs/data/analytics/confidence-interval"
 ---
 
 Data storytelling is the practice of communicating an analytical finding through evidence, narrative, and visual representation. It helps an audience understand what the data shows, why the finding matters, and what decision or action may follow.
