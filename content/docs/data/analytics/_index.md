@@ -21,6 +21,14 @@ The work is often described as a four-level model. Each level answers a differen
 
 The levels form a progression from observation to action, but they are not a ranking of business value or technical sophistication. A reliable descriptive metric can be more useful than an inaccurate prediction, and a prescriptive recommendation is only as trustworthy as the evidence beneath it. In practice, mature analytics teams move between the levels as a decision requires.
 
+## Analytical Goals and Statistical Methods
+
+The four-level model organizes analytics by **analytical goal**: what a team wants to learn and which decision it needs to support. Descriptive, diagnostic, predictive, and prescriptive analytics describe different kinds of questions.
+
+Statistical methods form a separate organizing dimension: they describe how data is handled, estimated, and evaluated to answer those questions. A **confidence interval**, for example, is not an analytical goal in itself. It is a statistical method for expressing the uncertainty of an estimate from a sample as a range. It can be used across many contexts, including descriptive summaries, diagnostic comparisons, estimates of model coefficients, and A/B test effects.
+
+For this reason, confidence intervals are treated as an independent statistical-inference topic rather than assigned exclusively to one of the four levels. See [Confidence Interval](confidence-interval/) for details.
+
 Before applying these methods to unfamiliar data, [Data Understanding](data-understanding/) establishes what the data means, how it behaves, and whether it is suitable for the intended analysis.
 
 When an analysis needs to communicate a finding and support a decision, [Data Storytelling](data-storytelling/) connects its evidence to a clear narrative and useful visualizations.
