@@ -27,7 +27,7 @@ A confidence interval does not make the decision automatically. What counts as a
 
 ## Point and Interval Estimation
 
-A point estimate gives a single value for an unknown population parameter. For example, if 200 of 2,000 visitors at a EC site make a purchase, the observed sample conversion rate is 10%. This 10% is the point estimate.
+A point estimate gives a single value for an unknown population parameter. For example, if 200 of 2,000 visitors at an EC site make a purchase, the observed sample conversion rate is 10%. This 10% is the point estimate.
 
 If we repeated the study with a different set of visitors, the observed rate might be 9.6% or 10.4%. The point estimate alone does not show how much it might vary from sample to sample.
 
@@ -49,11 +49,11 @@ When constructing a confidence interval, we first choose a **confidence level**:
 
 A higher confidence level requires the interval to cover more of the possible sampling variation, so the interval is usually wider. For example, with a standard normal approximation, a two-sided 90% interval extends about 1.645 standard errors on either side of the estimate; a 95% interval extends about 1.96; and a 99% interval about 2.576. With the same data and method, the 99% interval is wider than the 95% interval.
 
-| Confidence level | Critical value under the normal approximation | Typical consideration |
-|---|---:|---|
-| 90% | about 1.645 | A relatively narrower interval, with lower coverage |
-| 95% | about 1.96 | A common balance between coverage and interval width |
-| 99% | about 2.576 | Higher coverage when missing the true value is especially costly; wider interval |
+| Confidence level | Critical value under the normal approximation | Typical consideration                                                            |
+| ---------------- | --------------------------------------------: | -------------------------------------------------------------------------------- |
+| 90%              |                                   about 1.645 | A relatively narrower interval, with lower coverage                              |
+| 95%              |                                    about 1.96 | A common balance between coverage and interval width                             |
+| 99%              |                                   about 2.576 | Higher coverage when missing the true value is especially costly; wider interval |
 
 These critical values are examples for two-sided intervals using the standard normal distribution. In practice, the appropriate reference distribution—such as a t distribution—depends on the estimand and estimation method, so the critical value may differ.
 
