@@ -27,7 +27,7 @@ A confidence interval does not make the decision automatically. What counts as a
 
 ## Point and Interval Estimation
 
-A point estimate gives a single value for an unknown population parameter. For example, if 200 of 2,000 visitors make a purchase, the observed sample conversion rate is 10%. This 10% is the point estimate.
+A point estimate gives a single value for an unknown population parameter. For example, if 200 of 2,000 visitors at a EC site make a purchase, the observed sample conversion rate is 10%. This 10% is the point estimate.
 
 If we repeated the study with a different set of visitors, the observed rate might be 9.6% or 10.4%. The point estimate alone does not show how much it might vary from sample to sample.
 
@@ -38,10 +38,6 @@ The interval becomes more useful when compared with a practical decision thresho
 Similarly, suppose an A/B test estimates that a treatment improves a metric by 2 percentage points, but the 95% confidence interval runs from -1 to +5 points. The data are still compatible with no effect or a small negative effect. If the interval instead runs from +1 to +3 points, the result more consistently supports a positive effect under the chosen method.
 
 In short, a point estimate gives a single representative estimate, while an interval estimate communicates its uncertainty and the range of values compatible with the data and method. For decisions, consider both the estimated effect size and its precision.
-
-A point estimate gives a single value for an unknown population parameter. For example, a sample mean can be used as an estimate of the population mean.
-
-Interval estimation reports a range that reflects uncertainty under the estimation procedure. If the sample mean is 50 and its 95% confidence interval is [48, 52], the estimate is reported as 50 with an interval from 48 to 52.
 
 ## What a 95% Confidence Interval Means
 
