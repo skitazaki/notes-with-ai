@@ -7,11 +7,37 @@ prev: "/docs/data/analytics/data-storytelling"
 next: "/docs/data/analytics"
 ---
 
-A confidence interval (CI) is a statistical method that expresses the uncertainty of an estimate of a population parameter as a range. It communicates not only a point estimate, but also how precisely the estimate is obtained under a specified procedure.
+A confidence interval (CI) is a statistical method that expresses the uncertainty of an estimate of a population parameter as a range. It makes sampling variability visible and helps answer **how much we can rely on an estimate when making a decision**.
+
+For example, when evaluating whether a campaign increased a purchase rate, the observed rate alone does not distinguish a real effect from chance variation in the sample. Looking at a confidence interval helps assess whether the effect could be negligible or whether a practically meaningful improvement is plausible.
 
 A confidence interval belongs to a different organizing dimension from the four-level model of analytics, which classifies **what an analysis aims to learn**. A confidence interval is not an analytical goal; it is an estimation method used in many settings, including descriptive summaries, diagnostic comparisons, model coefficient estimates, and A/B tests. See [Data Analytics](../) for the broader structure.
 
+## When to Use a Confidence Interval
+
+Use a confidence interval when you want to assess the size of an effect or difference estimated from a sample, and understand how uncertain that estimate is. It is especially useful for questions such as:
+
+- **Assessing an effect size:** How many percentage points did a campaign change conversion or retention, and how uncertain is that change?
+- **Checking against a practical threshold:** Does the estimated average processing time or defect rate appear to meet a target or tolerance?
+- **Interpreting comparisons:** In an A/B test or group comparison, what range of differences is reasonably consistent with the data?
+- **Evaluating precision:** If the interval is wide relative to the decision at hand, do we need more data or a different study?
+- **Communicating model estimates:** How uncertain are estimated regression coefficients or mean responses?
+
+A confidence interval does not make the decision automatically. What counts as a meaningful effect, and how much uncertainty is acceptable, should be considered alongside business thresholds and risk.
+
 ## Point and Interval Estimation
+
+A point estimate gives a single value for an unknown population parameter. For example, if 200 of 2,000 visitors make a purchase, the observed sample conversion rate is 10%. This 10% is the point estimate.
+
+If we repeated the study with a different set of visitors, the observed rate might be 9.6% or 10.4%. The point estimate alone does not show how much it might vary from sample to sample.
+
+Interval estimation reports a range that reflects uncertainty under the estimation procedure. Suppose the point estimate is 10% and its 95% confidence interval is approximately 8.7% to 11.3% (illustrative values). Reporting the interval alongside 10% communicates the uncertainty due to sampling, rather than presenting the observed rate as if it were exact.
+
+The interval becomes more useful when compared with a practical decision threshold. If the target conversion rate is at least 10%, an estimate of 10% with an interval from 8.7% to 11.3% still leaves meaningful uncertainty about whether the true rate is below the target. It would be premature to declare the target achieved based on the point estimate alone.
+
+Similarly, suppose an A/B test estimates that a treatment improves a metric by 2 percentage points, but the 95% confidence interval runs from -1 to +5 points. The data are still compatible with no effect or a small negative effect. If the interval instead runs from +1 to +3 points, the result more consistently supports a positive effect under the chosen method.
+
+In short, a point estimate gives a single representative estimate, while an interval estimate communicates its uncertainty and the range of values compatible with the data and method. For decisions, consider both the estimated effect size and its precision.
 
 A point estimate gives a single value for an unknown population parameter. For example, a sample mean can be used as an estimate of the population mean.
 
