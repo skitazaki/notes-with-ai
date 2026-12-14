@@ -163,7 +163,7 @@ When treated as part of metadata operations, the semantic layer becomes more tha
 
 Metadata is also an important integration point between delivery processes and data operations.
 
-In software systems, DevOps emphasizes automation, observability, repeatability, and controlled change. DataOps applies similar principles to data pipelines, analytical assets, and data products. Metadata helps connect these disciplines by making data assets visible within operational workflows rather than treating them as isolated artifacts.
+In software systems, DevOps emphasizes automation, observability, repeatability, and controlled change. DataOps applies similar principles to data pipelines, analytical assets, and data products. See the [DataOps overview](/docs/data/engineering/dataops/) for its lifecycle, practices, and relationship with adjacent disciplines. Metadata helps connect these disciplines by making data assets visible within operational workflows rather than treating them as isolated artifacts.
 
 In practice, DevOps and DataOps integration is strengthened when metadata is used to:
 
