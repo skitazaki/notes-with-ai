@@ -102,4 +102,4 @@ next: "/docs/acc/security-operations/risk-based-access-control"
 5. 許可、制約付き許可、承認要求、拒否のいずれかをポリシーで選びます。総合スコアで絶対的な制約を覆してはいけません。
 6. 実行時に結果を適用して判断を記録し、状況や制御の有効性に重要な変化があれば再評価します。
 
-概念モデルは [リスクベースアクセス制御](/ja/docs/acc/security-operations/risk-based-access-control/) を参照してください。評価材料となるプロファイルの観点は、[アクセス判断に用いるリスクプロファイル](/ja/docs/acc/security-operations/risk-based-access-control/risk-profile/) で説明しています。関連する資料として、[認可モデルとポリシーシステム](/ja/docs/acc/authorization-systems/authorization-models/)と[AI エージェントと自律的な認可](/ja/docs/acc/ai-emerging-systems/ai-agents/) も参照してください。
+概念モデルは [リスクベースアクセス制御](/ja/docs/acc/security-operations/risk-based-access-control/) を参照してください。評価材料となるプロファイルの観点は、[アクセス判断に用いるリスクプロファイル](/ja/docs/acc/security-operations/risk-based-access-control/risk-profile/) で説明しています。関連する資料として、[認可モデルとポリシーシステム](/ja/docs/acc/authorization-systems/authorization-models/) と [AI エージェントと自律的な認可](/ja/docs/acc/ai-emerging-systems/ai-agents/) も参照してください。
