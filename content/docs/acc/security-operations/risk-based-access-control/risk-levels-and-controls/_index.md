@@ -3,7 +3,7 @@ date: "2026-12-16T12:00:00+09:00"
 title: "Risk Levels and Access Controls"
 weight: 2
 prev: "/docs/acc/security-operations/risk-based-access-control/risk-profile"
-next: "/docs/acc/security-operations/defense-in-depth"
+next: "/docs/acc/security-operations/risk-based-access-control"
 ---
 
 Risk levels summarize the assessed risk of a particular request so that a policy can select proportionate access and execution controls. They are decision aids: the level is tied to an action, resource, and context, not permanently assigned to an agent.
