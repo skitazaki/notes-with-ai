@@ -3,7 +3,7 @@ date: "2026-12-16T12:00:00+09:00"
 title: "アクセス判断に用いるリスクプロファイル"
 weight: 1
 prev: "/docs/acc/security-operations/risk-based-access-control"
-next: "/docs/acc/security-operations/risk-based-access-control"
+next: "/docs/acc/security-operations/defense-in-depth"
 ---
 
 リスクプロファイルは、構成された主体について、アクセス要求を評価するときに関係する特性と運用範囲を記述します。人、サービス、エージェントが何に到達でき、何を実行でき、どの程度自律的に動作し、どのような情報を扱い、どの安全策が利用できるかを理解する助けになります。

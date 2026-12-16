@@ -3,7 +3,7 @@ date: "2026-12-16T12:00:00+09:00"
 title: "Risk Profiles for Access Decisions"
 weight: 1
 prev: "/docs/acc/security-operations/risk-based-access-control"
-next: "/docs/acc/security-operations/risk-based-access-control"
+next: "/docs/acc/security-operations/defense-in-depth"
 ---
 
 A risk profile describes the characteristics and operating envelope of a configured principal that matter when evaluating access requests. It helps decision makers understand what a person, service, or agent can reach and do, how independently it can act, what information it handles, and which safeguards are available.
