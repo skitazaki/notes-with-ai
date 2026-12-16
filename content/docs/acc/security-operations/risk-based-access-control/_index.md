@@ -40,6 +40,8 @@ Useful assessments distinguish three related views:
 
 The effective assessment combines the views that matter to the request. A single static “high-risk agent” label loses the distinctions between a safe bounded task and a sensitive operation, while a low baseline label can hide a dangerous action.
 
+For a structured description of a principal's baseline characteristics and operating envelope, see [Risk Profiles for Access Decisions](/docs/acc/security-operations/risk-based-access-control/risk-profile/).
+
 ### From profile to enforcement
 
 At a conceptual level, a risk-sensitive authorization decision follows a repeated sequence:
