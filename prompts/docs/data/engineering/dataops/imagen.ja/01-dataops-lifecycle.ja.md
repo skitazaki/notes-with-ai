@@ -1,6 +1,7 @@
 ---
 type: image
 path: /docs/data/engineering/dataops
+description: デリバリーの主経路とフィードバックによる改善経路を示すDataOpsのライフサイクル図
 ---
 
 # 画像生成プロンプト — DataOps の継続的なライフサイクル

@@ -77,6 +77,9 @@ displayCopyright = true
 displayPoweredBy = false
 
 [markup]
+[markup.goldmark.parser.attribute]
+block = true
+
 [markup.highlight]
 noClasses = false
 

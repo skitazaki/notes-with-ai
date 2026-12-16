@@ -1,6 +1,7 @@
 ---
 type: image
 path: /docs/data/engineering/dataops
+description: DataOps lifecycle diagram showing the delivery path and feedback-driven improvement path
 ---
 
 # Image Generation Prompt — DataOps Continuous Lifecycle

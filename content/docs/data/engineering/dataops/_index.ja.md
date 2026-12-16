@@ -135,7 +135,7 @@ DataOps は隣接する領域と連携し、それぞれの成果を活用しま
 - **Data Engineering** はデータプラットフォームとパイプラインを設計、実装、運用します。DataOps の技術的な基盤の多くを担います。
 - [**Data Management**](/ja/docs/data/management/) はデータ品質、ライフサイクル、アクセシビリティ、利用可能性を維持します。DataOps のデリバリー実践は、これらの期待を運用に反映する助けになります。
 - [**Data Governance**](/ja/docs/data/governance/) は方針、意思決定権、説明責任、統制を定めます。DataOps のワークフローは、適用可能な確認を自動化し、運用上の証拠を利用可能にします。
-- **Metadata** はデータの意味、所在、所有者、依存関係、状態を記述します。DataOps はメタデータを変更影響の把握、可観測性、発見、フィードバックに活用します。[Metadata における DevOps と DataOps の統合](/docs/data/metadata/#devopsdataopsの統合)も参照してください。
+- **Metadata** はデータの意味、所在、所有者、依存関係、状態を記述します。DataOps はメタデータを変更影響の把握、可観測性、発見、フィードバックに活用します。[Metadata における DevOps と DataOps の統合](/ja/docs/data/metadata/#devops-dataops-integration) も参照してください。
 - [**Data Mesh**](/ja/docs/data/architecture/data-mesh/) は、ドメインデータをプロダクトとして扱い、共有プラットフォーム機能を提供する、データアーキテクチャと組織的な所有のアプローチです。DataOps の実践はドメインチームや共有プラットフォームの運用を支援できますが、Data Mesh と DataOps が扱う問いは異なります。
 
 これらの区別は互いを補完します。エンジニアリングは機能を構築・運用し、マネジメントとガバナンスは期待や統制を定めて維持し、メタデータは資産とその背景を理解可能にします。DataOps は運用担当者とデータ利用者の学びを通じて、デリバリーサイクルと改善サイクルを連動させます。
