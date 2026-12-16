@@ -2,6 +2,8 @@
 date: "2026-12-16T12:00:00+09:00"
 title: "リスクレベルとアクセス制御"
 weight: 2
+prev: "/docs/acc/security-operations/risk-based-access-control/risk-profile"
+next: "/docs/acc/security-operations/defense-in-depth"
 ---
 
 リスクレベルは、特定の要求について評価したリスクを要約し、ポリシーが釣り合いの取れたアクセス制御や実行制御を選ぶために使います。あくまで判断を支援するものであり、エージェントに恒久的に割り当てるレベルではありません。特定の操作、リソース、状況に結び付けます。
@@ -47,7 +49,7 @@ weight: 2
 
 ### プロファイルを二重計上せずに使う
 
-[リスクプロファイル](/docs/acc/security-operations/risk-based-access-control/risk-profile/) の 7 つの観点は、評価の異なる部分に証拠を与えます。能力と自律性は、事象の起こり方や影響の広がり方に関係する場合があります。データと操作は、何が露出または変更されるかを示します。影響は結果を表し、露出は関連する経路や入力を考える材料となります。統制は安全策の有効性を評価するために使います。
+[リスクプロファイル](/ja/docs/acc/security-operations/risk-based-access-control/risk-profile/) の 7 つの観点は、評価の異なる部分に証拠を与えます。能力と自律性は、事象の起こり方や影響の広がり方に関係する場合があります。データと操作は、何が露出または変更されるかを示します。影響は結果を表し、露出は関連する経路や入力を考える材料となります。統制は安全策の有効性を評価するために使います。
 
 一つの観点を、意味が明確に分かれていないのに影響と可能性の両方に加え、さらに安全策の調整でも再計上しないでください。特に統制はリスク処置と安全策の有効性を表します。総合値へ無条件に足し込む脅威値ではありません。
 
@@ -100,4 +102,4 @@ weight: 2
 5. 許可、制約付き許可、承認要求、拒否のいずれかをポリシーで選びます。総合スコアで絶対的な制約を覆してはいけません。
 6. 実行時に結果を適用して判断を記録し、状況や制御の有効性に重要な変化があれば再評価します。
 
-概念モデルは[リスクベースアクセス制御](/docs/acc/security-operations/risk-based-access-control/) を参照してください。評価材料となるプロファイルの観点は、[アクセス判断に用いるリスクプロファイル](/docs/acc/security-operations/risk-based-access-control/risk-profile/) で説明しています。関連する資料として、[認可モデルとポリシーシステム](/docs/acc/authorization-systems/authorization-models/)と[AI エージェントと自律的な認可](/docs/acc/ai-emerging-systems/ai-agents/) も参照してください。
+概念モデルは[リスクベースアクセス制御](/ja/docs/acc/security-operations/risk-based-access-control/) を参照してください。評価材料となるプロファイルの観点は、[アクセス判断に用いるリスクプロファイル](/ja/docs/acc/security-operations/risk-based-access-control/risk-profile/) で説明しています。関連する資料として、[認可モデルとポリシーシステム](/ja/docs/acc/authorization-systems/authorization-models/)と[AI エージェントと自律的な認可](/ja/docs/acc/ai-emerging-systems/ai-agents/) も参照してください。

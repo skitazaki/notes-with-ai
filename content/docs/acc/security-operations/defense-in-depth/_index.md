@@ -3,7 +3,7 @@ date: "2026-05-10T13:10:00+09:00"
 title: "Defense-in-Depth Architecture"
 aliases: ["/docs/acc/defense-in-depth/"]
 weight: 1
-prev: "/docs/acc/security-operations/risk-based-access-control/risk-profile"
+prev: "/docs/acc/security-operations/risk-based-access-control/risk-levels-and-controls"
 next: "/docs/acc/security-operations/threat-models"
 ---
 
