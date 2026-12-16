@@ -81,3 +81,5 @@ For agent systems, the PEP should sit as close as possible to the real side effe
 Low-risk actions may be pre-authorized within a bounded policy. Medium-risk actions may require secondary checks such as data-classification validation or anomaly detection. High-risk actions such as privilege changes, production writes, or regulated data export should require explicit approval or cryptographic delegation.
 
 The objective is not to block autonomy entirely. It is to make autonomous behavior bounded, observable, and governable.
+
+An agent's baseline controls do not determine the risk of every operation it requests. [Risk-Based Access Control](/docs/acc/security-operations/risk-based-access-control/) explains how action-level and contextual risk can inform authorization while preserving explicit delegation and policy constraints.

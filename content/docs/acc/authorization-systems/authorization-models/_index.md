@@ -66,6 +66,8 @@ Modern policy systems often separate:
 
 Technologies such as OPA, Cedar, Zanzibar-inspired graph systems, and XACML-style engines differ in syntax and deployment model, but they all face the same architectural concerns: latency, caching, consistency, policy rollout safety, and explainability.
 
+Risk assessment can add request-specific evidence to these models without replacing their permission semantics. See [Risk-Based Access Control](/docs/acc/security-operations/risk-based-access-control/) for the distinction between risk evaluation and an authorization policy decision.
+
 ## Implementation and Operations
 
 ### Practical guidance
