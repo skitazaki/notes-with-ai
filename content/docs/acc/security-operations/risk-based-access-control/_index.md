@@ -3,7 +3,7 @@ date: "2026-12-14T12:00:00+09:00"
 title: "Risk-Based Access Control"
 weight: 0
 prev: "/docs/acc/security-operations"
-next: "/docs/acc/security-operations/defense-in-depth"
+next: "/docs/acc/security-operations/risk-based-access-control/risk-profile"
 ---
 
 Risk-based access control makes authorization sensitive to the risk of a specific action in its current context. A decision considers who or what is requesting access and what permission is requested, then evaluates the potential harm and the safeguards that apply to that request.
@@ -39,6 +39,8 @@ Useful assessments distinguish three related views:
 - **Contextual risk** reflects current conditions such as the requesting user and delegation, resource sensitivity, device or workload state, session, location where relevant, and unusual surrounding signals.
 
 The effective assessment combines the views that matter to the request. A single static “high-risk agent” label loses the distinctions between a safe bounded task and a sensitive operation, while a low baseline label can hide a dangerous action.
+
+For a structured description of a principal's baseline characteristics and operating envelope, see [Risk Profiles for Access Decisions](/docs/acc/security-operations/risk-based-access-control/risk-profile/).
 
 ### From profile to enforcement
 
