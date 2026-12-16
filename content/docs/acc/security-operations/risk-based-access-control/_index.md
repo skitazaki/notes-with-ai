@@ -80,6 +80,8 @@ Some decisions should not be traded against a favorable score. Explicit policy c
 
 An override should not silently convert a deny into an allow. Record the reason, approving authority, scope, duration, and applicable safeguards so that the exception remains accountable and reviewable.
 
+For examples of how assessed risk levels can shape access and execution controls, see [Risk Levels and Access Controls](/docs/acc/security-operations/risk-based-access-control/risk-levels-and-controls/).
+
 ## Implementation and Operations
 
 ### Applying the model

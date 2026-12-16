@@ -80,6 +80,8 @@ next: "/docs/acc/security-operations/risk-based-access-control/risk-profile"
 
 例外によって拒否を暗黙に許可へ変えてはいけません。理由、承認者、対象範囲、有効期間、適用する安全策を記録し、説明とレビューができる状態にします。
 
+評価したリスクレベルをアクセス制御や実行制御に反映する例は、[リスクレベルとアクセス制御](/ja/docs/acc/security-operations/risk-based-access-control/risk-levels-and-controls/) を参照してください。
+
 ## 実装と運用
 
 ### モデルの適用
@@ -94,6 +96,7 @@ next: "/docs/acc/security-operations/risk-based-access-control/risk-profile"
 6. レビューに必要な判断材料、ポリシーのバージョン、結果、義務、例外の詳細を記録します。不要な機微情報は記録しないようにします。
 7. 結果と統制の有効性を監視し、証拠の変化に応じてプロファイルとポリシーを見直します。
 
+AIエージェントについては、[AIエージェントと自律的な認可](/ja/docs/acc/ai-emerging-systems/ai-agents/) で、委任されたアイデンティティ、範囲を限定したツール、承認境界、適用ポイントを説明しています。リスク評価はこれらの制御を補完しますが、タスクの範囲や明示的な委任を置き換えるものではありません。
 AIエージェントについては、[AIエージェントと自律的な認可](/ja/docs/acc/ai-emerging-systems/ai-agents/) で、委任されたアイデンティティ、範囲を限定したツール、承認境界、適用ポイントを説明しています。リスク評価はこれらの制御を補完しますが、タスクの範囲や明示的な委任を置き換えるものではありません。
 
 ### 制約と説明責任
