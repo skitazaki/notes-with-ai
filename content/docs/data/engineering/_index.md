@@ -3,6 +3,7 @@ date: "2026-08-17T09:00:00+09:00"
 title: "Data Engineering"
 weight: 3
 prev: "/docs/data"
+next: "/docs/data/engineering/ingestion"
 ---
 
 Data Engineering is the discipline of designing, implementing, automating, and operating systems that move and transform data into forms that downstream systems and people can use. Its central question is: **How do we build and operate reliable data flows and data platforms?**
@@ -24,6 +25,7 @@ This is a conceptual flow, not a required linear architecture. Real systems cont
 {{< card link="processing/" title="Data Processing" icon="chip" subtitle="Transforming source and intermediate data into useful datasets" >}}
 {{< card link="orchestration/" title="Data Orchestration" icon="share" subtitle="Coordinating workloads, dependencies, state, and failure handling" >}}
 {{< card link="observability/" title="Data Observability" icon="eye" subtitle="Understanding pipeline health, data-flow behavior, and dependencies" >}}
+{{< card link="dataops/" title="DataOps" icon="refresh" subtitle="Collaborative delivery and continuous improvement for data" >}}
 {{< /cards >}}
 
 Together, these capabilities provide a focused engineering view: move data, process it, coordinate the work, and observe the resulting system so it can operate reliably as conditions change.
@@ -82,6 +84,8 @@ Data Engineering applies software-engineering practices to data systems:
 ![Continuous engineering delivery loop moving from code through test, build, deploy, operate, and observe, with feedback returning to code](engineering-delivery-loop.webp "Engineering Delivery Loop")
 
 Automated tests, controlled builds, environment promotion, Infrastructure as Code, schema migration, deployment automation, and post-deployment validation make changes repeatable and auditable. These practices are a natural future expansion area; they are introduced here without creating placeholder pages.
+
+[DataOps](dataops/) connects these engineering practices with cross-functional collaboration, continuous validation, operational feedback, and improvement from the perspective of data users. It complements the implementation focus of Data Engineering.
 
 ## Relationships with Neighboring Data Disciplines
 

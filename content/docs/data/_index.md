@@ -206,7 +206,7 @@ People define ownership, accountability, and capability maturity across the data
 
 Processes define how data flows through the organization from creation to value realization.
 They operationalize the lifecycle across Source, Enablement, Value, and Control layers.
-**DataOps** is a delivery methodology which governs how data engineering and analytics operate, applying DevOps principles to data lifecycle delivery, improving reliability and speed.
+**[DataOps](/docs/data/engineering/dataops/)** is a collaborative approach to delivering and operating data capabilities. It applies automation, validation, and feedback across the data lifecycle to improve reliability and the value people get from data.
 
 - **Source** – Collect datasets systematically and manually from internal systems, external partners, APIs, and public sources
 - **Enable** – Organize, validate, transform, and maintain datasets on a governed data platform

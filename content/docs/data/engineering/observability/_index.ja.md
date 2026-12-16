@@ -3,7 +3,7 @@ date: "2026-08-17T09:00:00+09:00"
 title: "データ可観測性"
 weight: 4
 prev: "/docs/data/engineering/orchestration"
-next: "/docs/data/engineering"
+next: "/docs/data/engineering/dataops"
 ---
 
 データ可観測性（Data Observability）は、データパイプラインとデータフローの運用状態を理解するためのシグナルと文脈を提供します。**データシステムで何が起きており、なぜ起きているか**という問いに答えます。

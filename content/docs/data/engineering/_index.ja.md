@@ -23,6 +23,7 @@ next: "/docs/data/engineering/ingestion"
 {{< card link="processing/" title="データ処理" icon="chip" subtitle="ソースデータや中間データを利用可能なデータセットへ変換する" >}}
 {{< card link="orchestration/" title="データオーケストレーション" icon="share" subtitle="ワークロード、依存関係、状態、障害対応を調整する" >}}
 {{< card link="observability/" title="データ可観測性" icon="eye" subtitle="パイプラインの状態、データフローの挙動、依存関係を把握する" >}}
+{{< card link="dataops/" title="DataOps" icon="refresh" subtitle="データの協働的なデリバリーと継続的な改善" >}}
 {{< /cards >}}
 
 これらの能力を組み合わせることで、データを移動し、処理し、作業を調整し、システムを観測して、状況が変化しても信頼できる形で運用するという、データエンジニアリングの焦点が明確になります。
@@ -72,6 +73,8 @@ next: "/docs/data/engineering/ingestion"
 ![コード、テスト、ビルド、デプロイ、運用、観測を循環し、観測結果をコードへフィードバックするエンジニアリングのデリバリーループ](engineering-delivery-loop.ja.webp "エンジニアリングのデリバリーループ")
 
 自動テスト、制御されたビルド、環境昇格、Infrastructure as Code、スキーマ移行、デプロイ自動化、デプロイ後の検証により、変更を再現可能かつ監査可能にします。
+
+[DataOps](dataops/) は、これらのエンジニアリング実践を、職能をまたぐ協働、継続的な検証、運用からのフィードバック、データ利用者の視点に立った改善へとつなぎます。Data Engineering の実装面を補完する取り組みです。
 
 ## 隣接するデータ領域との関係
 
