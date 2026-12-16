@@ -2,6 +2,8 @@
 date: "2026-12-16T12:00:00+09:00"
 title: "アクセス判断に用いるリスクプロファイル"
 weight: 1
+prev: "/docs/acc/security-operations/risk-based-access-control"
+next: "/docs/acc/security-operations/risk-based-access-control/risk-levels-and-controls"
 ---
 
 リスクプロファイルは、構成された主体について、アクセス要求を評価するときに関係する特性と運用範囲を記述します。人、サービス、エージェントが何に到達でき、何を実行でき、どの程度自律的に動作し、どのような情報を扱い、どの安全策が利用できるかを理解する助けになります。
@@ -93,4 +95,4 @@ weight: 1
 
 モデルやソフトウェアのバージョン、プロンプト、ツール、統合機能、権限、データアクセス、ランタイムの制御、自律性が変わったらプロファイルを見直します。インシデント後や、監視によって前提が成り立たなくなった場合も再確認してください。プロファイルはレビューの材料であり、要求ごとの認可や継続的な制御検証の代わりにはなりません。
 
-プロファイルが個々のアクセス判断にどう結び付くかは、[リスクベースアクセス制御](/docs/acc/security-operations/risk-based-access-control/) を参照してください。関連概念については、[認可モデルとポリシーシステム](/docs/acc/authorization-systems/authorization-models/)、[ワークロード、マシン、非人間 ID](/docs/acc/identity-foundations/nonhuman-identity/)、[AI エージェントと自律的な認可](/docs/acc/ai-emerging-systems/ai-agents/)、[分類と取り扱い](/docs/data/security/classification-and-handling/) を参照してください。
+プロファイルが個々のアクセス判断にどう結び付くかは、[リスクベースアクセス制御](/ja/docs/acc/security-operations/risk-based-access-control/) を参照してください。関連概念については、[認可モデルとポリシーシステム](/ja/docs/acc/authorization-systems/authorization-models/)、[ワークロード、マシン、非人間 ID](/ja/docs/acc/identity-foundations/nonhuman-identity/)、[AI エージェントと自律的な認可](/ja/docs/acc/ai-emerging-systems/ai-agents/)、[分類と取り扱い](/ja/docs/data/security/classification-and-handling/) を参照してください。

@@ -3,7 +3,7 @@ date: "2026-12-14T12:00:00+09:00"
 title: "Risk-Based Access Control"
 weight: 0
 prev: "/docs/acc/security-operations"
-next: "/docs/acc/security-operations/defense-in-depth"
+next: "/docs/acc/security-operations/risk-based-access-control/risk-profile"
 ---
 
 Risk-based access control makes authorization sensitive to the risk of a specific action in its current context. A decision considers who or what is requesting access and what permission is requested, then evaluates the potential harm and the safeguards that apply to that request.
