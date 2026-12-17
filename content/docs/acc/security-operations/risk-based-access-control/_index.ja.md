@@ -80,6 +80,8 @@ next: "/docs/acc/security-operations/risk-based-access-control/risk-profile"
 
 例外によって拒否を暗黙に許可へ変えてはいけません。理由、承認者、対象範囲、有効期間、適用する安全策を記録し、説明とレビューができる状態にします。
 
+評価したリスクレベルをアクセス制御や実行制御に反映する例は、[リスクレベルとアクセス制御](/ja/docs/acc/security-operations/risk-based-access-control/risk-levels-and-controls/) を参照してください。
+
 ## 実装と運用
 
 ### モデルの適用

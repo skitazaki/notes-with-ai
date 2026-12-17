@@ -3,7 +3,7 @@ date: "2026-05-10T13:10:00+09:00"
 title: "多層防御アーキテクチャ"
 aliases: ["/docs/acc/defense-in-depth/"]
 weight: 1
-prev: "/docs/acc/security-operations/risk-based-access-control/risk-profile"
+prev: "/docs/acc/security-operations/risk-based-access-control"
 next: "/docs/acc/security-operations/threat-models"
 ---
 
