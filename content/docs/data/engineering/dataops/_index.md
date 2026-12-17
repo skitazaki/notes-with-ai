@@ -8,7 +8,7 @@ next: "/docs/data/engineering"
 
 DataOps is an approach to delivering and operating data products and analytical capabilities through collaboration, automation, continuous validation, and learning. It links two related cycles: a **Delivery cycle** that moves a data change through ingestion, transformation, validation, deployment, delivery, and monitoring; and an **Improvement cycle** that uses operational evidence and feedback from data users to decide what should change next. Delivery creates evidence for improvement, and improvement shapes the next delivery. The cycles have different purposes but operate as one system.
 
-DataOps is not a product, a particular architecture, or another name for CI/CD. Tools and automation support the work, but the approach also depends on clear ownership, frequent collaboration among the people who produce and use data, and feedback that changes what teams build and operate. Definitions and principle sets vary across the field, as discussed in a [review of DataOps definitions and lifecycle coverage](https://personales.upv.es/thinkmind/DATA_ANALYTICS/DATA_ANALYTICS_2021/data_analytics_2021_3_50_60037.html). The seven principles below are an explanatory model for this documentation, not a standardized taxonomy. They draw on recurring themes such as collaboration, iteration, quality, and reflection in the [DataOps Manifesto](https://dataopsmanifesto.org/en/).
+DataOps is not a product, a particular architecture, or another name for CI/CD. Tools and automation support the work, but the approach also depends on clear ownership, frequent collaboration among the people who produce and use data, and feedback that changes what teams build and operate. Definitions and principle sets vary across the field, as discussed in a [review of DataOps definitions and lifecycle coverage](https://personales.upv.es/thinkmind/DATA_ANALYTICS/DATA_ANALYTICS_2021/data_analytics_2021_3_50_60037.html). The six principles below are an explanatory model for this documentation, not a standardized taxonomy. They draw on recurring themes such as collaboration, iteration, quality, and reflection in the [DataOps Manifesto](https://dataopsmanifesto.org/en/).
 
 ## Problems DataOps Addresses
 
@@ -24,11 +24,11 @@ Common problems include:
 - Results that cannot be reproduced because code, configuration, or inputs are not traceable
 - Few reliable ways for data users to report unmet needs and see improvements
 
-DataOps addresses these problems as a connected delivery and operating system. Improving deployment speed alone does not solve them: a faster release that breaks a shared definition or delivers unsuitable data is not a better outcome.
+These problems reinforce one another. Slow handoffs make changes harder to coordinate; weak checks and incomplete change history make releases risky; limited operational evidence and user feedback make it harder to choose what to fix next. DataOps addresses them as a connected delivery and operating system. Improving deployment speed alone does not solve them: a faster release that breaks a shared definition or delivers unsuitable data is not a better outcome.
 
 ## Core Principles
 
-These principles describe mutually reinforcing practices. They are a practical synthesis rather than a claim that one official set of seven DataOps principles exists.
+The problems above point to six mutually reinforcing practices. First, teams coordinate work and remove avoidable manual effort. They then verify and retain enough history to make changes trustworthy. Finally, they use operational evidence and user feedback to decide what to improve. This is a practical synthesis, not a claim that one official set of DataOps principles exists.
 
 ### Collaboration
 
@@ -42,25 +42,21 @@ Automate repeatable checks and actions such as builds, tests, environment setup,
 
 Validate data and its delivery at multiple points: source assumptions, schema and contract compatibility, transformation behavior, quality expectations, access policies, and production outcomes. Tests should provide timely, actionable feedback. The checks should reflect intended use; no finite test suite proves that data is fit for every possible purpose.
 
-### Version Control
+### Traceable Change and Reproducibility
 
-Track the code and configuration that define pipelines, tests, infrastructure, and data products. Where the platform allows it, record relevant schema, reference data, and input or output versions as well. Version history supports review, comparison, controlled release, and investigation of when behavior changed.
+Track the code and configuration that define pipelines, tests, infrastructure, and data products. Where the platform allows it, record relevant schema, reference data, inputs, dependencies, and execution context as well. This history supports review, comparison, and controlled release; together, these records make a result explainable and repeatable, and help teams verify a successful release or diagnose and recover from a failure. Version control is one important part of reproducibility, while reproducibility also depends on inputs and runtime context.
 
 ### Observability
 
 Collect signals about pipeline execution and the resulting data, including freshness, volume, schema, quality checks, latency, and failures. Connect those signals to ownership, dependencies, and expected service so that teams can understand what happened, who may be affected, and what response is appropriate. Monitoring detects known conditions; observability uses related signals and context to investigate unfamiliar ones.
 
-### Reproducibility
-
-Make results explainable and repeatable by preserving the versions of code, configuration, dependencies, relevant inputs, and execution context needed to understand a run. Reproducibility makes a successful release easier to verify and a failed result easier to diagnose or recover.
-
 ### Continuous Improvement
 
-Use operational evidence and feedback from data users to choose improvements. Feedback may concern usability, unclear definitions, quality, freshness, coverage, access constraints, or new needs. Teams acknowledge and prioritize that input, improve definitions, quality criteria, pipelines, delivery, or documentation, then share the result with affected users. Usage patterns, questions, and incidents are also inputs. Together, collecting evidence, choosing a change, and checking its effect form the Improvement cycle described below.
+Use operational evidence and feedback from data users to choose improvements. Feedback may concern usability, unclear definitions, quality, freshness, coverage, access constraints, or new needs. Teams acknowledge and prioritize that input, make a change, share it with affected users, and check its effect. Observability supplies evidence about what is happening; continuous improvement uses that evidence, along with user experience, to decide what should happen next. The Improvement cycle below describes this decision and learning loop.
 
 ## Two Interlocking Cycles
 
-The two cycles answer different questions. The **Delivery cycle** asks how to move a data change into use reliably. The **Improvement cycle** asks what should change, based on how the data performed and how people used it. The Improvement cycle does not replace or sit outside delivery: it directs a new iteration to the stage that needs attention.
+The two cycles turn the principles into a working story. The **Delivery cycle** asks how to move a data change into use reliably. The **Improvement cycle** asks what should change, based on how the data performed and how people used it. Observability makes the delivery evidence available; the Improvement cycle interprets that evidence with user feedback and directs a new iteration to the stage that needs attention.
 
 ![DataOps lifecycle showing the six-stage Delivery cycle from Ingest through Monitor and the Improvement cycle that connects monitoring, user feedback, and operational learning to the next iteration and targeted changes to Transform and Validate](dataops-lifecycle.webp "DataOps Lifecycle")
 
@@ -89,16 +85,16 @@ This lifecycle complements the more detailed engineering activities in [Data Ing
 
 The practices below are building blocks. A team selects and adapts them to its risk, delivery needs, and platform rather than adopting every technique as a fixed checklist.
 
-| Practice               | Contribution to DataOps                                                                       | Cycle supported          |
-| ---------------------- | --------------------------------------------------------------------------------------------- | ------------------------ |
-| CI/CD for data         | Builds, checks, and promotes pipeline and analytical changes in a repeatable way              | Delivery                 |
-| Data testing           | Checks delivery assumptions and outputs; feedback can refine tests and criteria               | Delivery and Improvement |
-| Data contracts         | Defines producer-consumer expectations that can be revised from user and operational feedback | Delivery and Improvement |
-| Schema evolution       | Changes interfaces in a controlled way and makes compatibility or migration decisions visible | Delivery                 |
-| Data observability     | Captures delivery signals that help prioritize and evaluate improvements                      | Delivery and Improvement |
-| Workflow orchestration | Coordinates dependencies, execution, retries, and recovery across workloads                   | Delivery                 |
-| Infrastructure as Code | Reviews and reproduces platform and environment configuration                                 | Delivery                 |
-| Data versioning        | Reproduces deliveries and helps compare changes or recover prior results                      | Delivery and Improvement |
+| Practice               | Contribution to DataOps                                                                       | Principle supported                                      | Cycle supported          |
+| ---------------------- | --------------------------------------------------------------------------------------------- | -------------------------------------------------------- | ------------------------ |
+| CI/CD for data         | Builds, checks, and promotes pipeline and analytical changes in a repeatable way              | Automation; Continuous Testing                           | Delivery                 |
+| Data testing           | Checks delivery assumptions and outputs; results can inform revised tests and criteria        | Continuous Testing; Continuous Improvement               | Delivery and Improvement |
+| Data contracts         | Defines producer-consumer expectations that can be revised from user and operational feedback | Collaboration; Continuous Improvement                    | Delivery and Improvement |
+| Schema evolution       | Changes interfaces in a controlled way and makes compatibility or migration decisions visible | Continuous Testing; Traceable Change and Reproducibility | Delivery                 |
+| Data observability     | Captures delivery signals that help teams understand behavior and evaluate improvements       | Observability; Continuous Improvement                    | Delivery and Improvement |
+| Workflow orchestration | Coordinates dependencies, execution, retries, and recovery across workloads                   | Automation; Observability                                | Delivery                 |
+| Infrastructure as Code | Reviews and reproduces platform and environment configuration                                 | Automation; Traceable Change and Reproducibility         | Delivery                 |
+| Data versioning        | Records data history to reproduce deliveries, compare changes, or recover prior results       | Traceable Change and Reproducibility                     | Delivery and Improvement |
 
 These practices overlap with [Data Engineering](../), which builds and operates the pipelines and platform capabilities. DataOps describes a broader way to coordinate and improve data delivery and operation; it does not replace engineering implementation or established data management responsibilities.
 
@@ -142,4 +138,4 @@ These distinctions are complementary: engineering builds and operates capabiliti
 
 ## Summary
 
-DataOps links two interdependent cycles. The Delivery cycle moves a change from ingestion through monitoring; the Improvement cycle uses operational evidence and data-user feedback to choose and evaluate the next change. Together, they make delivery repeatable while keeping data capabilities aligned with the needs and outcomes of the people who use them.
+DataOps connects coordinated, automated, and tested delivery with traceable changes, operational evidence, and learning from data users. The Delivery cycle moves a change from ingestion through monitoring; the Improvement cycle uses that evidence and feedback to choose and evaluate the next change. Together, the six principles and two cycles help teams deliver data capabilities reliably and keep them aligned with the needs of the people who use them.
