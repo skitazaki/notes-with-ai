@@ -141,7 +141,23 @@ Service level considerations include:
 - **Freshness** – how current the data is relative to real-world events
 - **Reliability** – consistency of successful data processing and delivery
 
-For example, a daily operational report may depend on data being refreshed before the start of business hours. Clearly defined service expectations make such dependencies explicit and measurable.
+A service expectation becomes operational when it is expressed as an observable indicator and a target. Three related terms help make this distinction:
+
+- **Service-level indicator (SLI)** – a quantitative measure of a service behavior that matters to its users. For data services, an SLI might measure the proportion of scheduled deliveries that make the required dataset available by an agreed cutoff.
+- **Service-level objective (SLO)** – a target for an SLI over a defined measurement window. It is an operating goal used to assess whether the service is meeting user needs.
+- **Service-level agreement (SLA)** – an explicit agreement between a provider and its consumers about the service level and what happens when the commitment is not met. It may define communication, escalation, or remedies; not every internal SLO needs to become an SLA.
+
+For example, consider a daily sales dataset used by an operational dashboard that must be ready by 08:00 on business days:
+
+| Element | Example |
+| --- | --- |
+| SLI | Percentage of scheduled business-day deliveries available by 08:00 |
+| SLO | At least 99% of scheduled deliveries meet the 08:00 cutoff over a rolling 90-business-day window |
+| SLA | A consumer agreement that commits to at least 98% on-time delivery in each calendar month, with notification by 09:00 when a delivery is missed and a service review if the monthly commitment is not met |
+
+The values above are illustrative, not universal targets. The measurement definition should specify the dataset, eligible delivery days, cutoff time, exclusions, and measurement window. In particular, a missed delivery should not silently disappear from the denominator. The provider and consumers should agree on how planned maintenance, source-system delays, and consumer-side failures are treated.
+
+The SLI provides evidence about actual behavior; the SLO turns that evidence into an operating target; and the SLA records the commitment and its consequences. Keeping these concepts distinct makes expectations measurable without turning every internal performance goal into a contractual promise.
 
 Service Level Management introduces transparency around performance characteristics. It clarifies what users can reasonably expect and provides visibility into adherence. Predictable service behavior reinforces trust in downstream analytical and operational processes.
 
