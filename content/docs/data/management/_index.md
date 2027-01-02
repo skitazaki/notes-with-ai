@@ -149,11 +149,11 @@ A service expectation becomes operational when it is expressed as an observable 
 
 For example, consider a daily sales dataset used by an operational dashboard that must be ready by 08:00 on business days:
 
-| Element | Example |
-| --- | --- |
-| SLI | Percentage of scheduled business-day deliveries available by 08:00 |
-| SLO | At least 99% of scheduled deliveries meet the 08:00 cutoff over a rolling 90-business-day window |
-| SLA | A consumer agreement that commits to at least 98% on-time delivery in each calendar month, with notification by 09:00 when a delivery is missed and a service review if the monthly commitment is not met |
+| Element | Example                                                                                                                                                                                                   |
+| ------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| SLI     | Percentage of scheduled business-day deliveries available by 08:00                                                                                                                                        |
+| SLO     | At least 99% of scheduled deliveries meet the 08:00 cutoff over a rolling 90-business-day window                                                                                                          |
+| SLA     | A consumer agreement that commits to at least 98% on-time delivery in each calendar month, with notification by 09:00 when a delivery is missed and a service review if the monthly commitment is not met |
 
 The values above are illustrative, not universal targets. The measurement definition should specify the dataset, eligible delivery days, cutoff time, exclusions, and measurement window. In particular, a missed delivery should not silently disappear from the denominator. The provider and consumers should agree on how planned maintenance, source-system delays, and consumer-side failures are treated.
 
