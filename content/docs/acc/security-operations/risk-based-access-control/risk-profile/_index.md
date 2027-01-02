@@ -8,6 +8,8 @@ next: "/docs/acc/security-operations/risk-based-access-control/risk-levels-and-c
 
 A risk profile describes the characteristics and operating envelope of a configured principal that matter when evaluating access requests. It helps decision makers understand what a person, service, or agent can reach and do, how independently it can act, what information it handles, and which safeguards are available.
 
+For clarity, the **principal** is the identity recognized by the authorization system (for example, a person, service, or agent). The **configured system** is the deployed arrangement operating under that identity: it may include an AI model, agent software, prompts and instructions, runtime, tools, integrations, permissions, and data connections. The principal and configured system are related but not interchangeable: the principal answers *who is acting*, while the configured system describes *what is deployed and how it is set up*. This profile describes the configured system and its operating boundary in relation to the principal; it does not treat the model alone as the actor or as proof of effective access.
+
 A profile is context for authorization, not an authorization decision or a universal risk score. It describes a principal and its configured environment; each requested action still needs evaluation against its target, purpose, and current context. The same agent may safely read one resource, need approval to update another, and be prohibited from a separate operation.
 
 ## Executive Summary
