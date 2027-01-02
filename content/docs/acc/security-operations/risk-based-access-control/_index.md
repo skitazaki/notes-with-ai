@@ -10,6 +10,16 @@ Risk-based access control makes authorization sensitive to the risk of a specifi
 
 Here, **risk-based access control** means using risk assessment to inform an authorization decision. It is distinct from **Role-Based Access Control (RBAC)**, where permissions are assigned to roles and roles to principals. The shared acronym can cause confusion, so this page spells out both meanings.
 
+### Terminology and system boundary
+
+In this page, **AI model** means the computational model that processes input and produces outputs. The word *model* can also refer to an operating model, conceptual model, or other non-AI construct; references to the AI component are therefore written as **AI model** where the distinction matters. An AI model is not, by itself, the complete agent or the identity under which an action is authorized.
+
+An **AI agent** is a software system that uses an AI model to pursue a task, determine or sequence steps, and, when configured to do so, invoke tools. The **runtime** is the execution environment in which the agent operates and where technical boundaries such as isolation, credentials, and resource access are applied. A **tool** is an interface through which the agent can request an operation from another system; making a tool available does not by itself authorize every operation exposed by that tool.
+
+A **principal** is the identity recognized by the authorization system as requesting or performing an action. It may represent a person, service, or agent. In an agent workflow, the AI model is generally a component used by the agent, while the agent's execution identity is the principal evaluated for access. If the agent acts on behalf of a person or another principal, that delegation and its limits must also be considered.
+
+Keep **capability** separate from **permission**. Capability describes what a component or configured system can technically do; permission describes what policy authorizes a principal to do with a particular resource and under stated conditions. A model may have the capability to generate code, for example, while the runtime prevents execution and the principal has no permission to modify a repository. **Autonomy** describes the discretion the agent has in selecting or carrying out steps; it does not independently grant permission.
+
 ## Executive Summary
 
 Risk assessment complements an authorization model; it does not replace identity, entitlement, policy, or enforcement. A role or other entitlement can establish what a principal may generally request. Attributes, relationships, and explicit policy then determine whether the particular request is allowed. Risk can inform that decision, for example by requiring additional approval, narrowing scope, or denying an action whose potential impact exceeds accepted limits.
